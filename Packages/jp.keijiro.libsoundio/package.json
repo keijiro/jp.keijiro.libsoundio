@@ -1,6 +1,7 @@
 {
     "author": "Keijiro Takahashi",
     "description": "libsoundio for Unity",
+    "dependencies": { "com.unity.burst": "1.8.0" },
     "displayName": "libsoundio",
     "keywords": [ "unity" ],
     "license": "MIT",
