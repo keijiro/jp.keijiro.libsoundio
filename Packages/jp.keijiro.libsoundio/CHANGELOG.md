@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [1.0.7] - 2026-12-03
 
 - Raised the minimum Unity version to 6000.3 (Unity 6.3).
 - Removed legacy code paths for Unity versions earlier than 2021.2.

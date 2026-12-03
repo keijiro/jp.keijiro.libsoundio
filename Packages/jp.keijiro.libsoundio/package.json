@@ -1,6 +1,6 @@
 {
   "name": "jp.keijiro.libsoundio",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "displayName": "libsoundio",
   "description": "libsoundio for Unity",
   "unity": "6000.3",
@@ -8,5 +8,8 @@
   "changelogUrl": "https://github.com/keijiro/jp.keijiro.libsoundio/blob/master/CHANGELOG.md",
   "documentationUrl": "https://github.com/keijiro/jp.keijiro.libsoundio",
   "licensesUrl": "https://github.com/keijiro/jp.keijiro.libsoundio/blob/master/LICENSE",
-  "license": "SEE LICENSE IN LICENSE"
+  "license": "SEE LICENSE IN LICENSE",
+  "_upm": {
+    "changelog": "- Raised the minimum Unity version to 6000.3 (Unity 6.3).<br>- Removed legacy code paths for Unity versions earlier than 2021.2.<br>- Added changelog, documentation, and license URLs to the package manifest.<br>- Added `CHANGELOG.md` to the package."
+  }
 }
