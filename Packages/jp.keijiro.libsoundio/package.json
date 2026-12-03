@@ -1,13 +1,12 @@
 {
-    "author": "Keijiro Takahashi",
-    "description": "libsoundio for Unity",
-    "dependencies": { "com.unity.burst": "1.8.0" },
-    "displayName": "libsoundio",
-    "keywords": [ "unity" ],
-    "license": "MIT",
-    "name": "jp.keijiro.libsoundio",
-    "repository": "github:keijiro/jp.keijiro.libsoundio",
-    "unity": "2019.3",
-    "unityRelease": "1f1",
-    "version": "1.0.6"
+  "name": "jp.keijiro.libsoundio",
+  "version": "1.0.6",
+  "displayName": "libsoundio",
+  "description": "libsoundio for Unity",
+  "unity": "6000.3",
+  "author": "Keijiro Takahashi",
+  "changelogUrl": "https://github.com/keijiro/jp.keijiro.libsoundio/blob/master/CHANGELOG.md",
+  "documentationUrl": "https://github.com/keijiro/jp.keijiro.libsoundio",
+  "licensesUrl": "https://github.com/keijiro/jp.keijiro.libsoundio/blob/master/LICENSE",
+  "license": "SEE LICENSE IN LICENSE"
 }

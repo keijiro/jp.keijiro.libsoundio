@@ -11,7 +11,7 @@ of this project is to provide low-latency audio input for Unity.
 
 ## System Requirements
 
-- Unity 2019.4 or later
+- Unity 6.3 or later
 - 64-bit desktop platforms (Windows, macOS, Linux)
 
 ## Installation

@@ -20,3 +20,6 @@ Desktop.ini
 /Temp
 /UIElementsSchema
 /UserSettings
+
+# UPM tarballs
+*.tgz

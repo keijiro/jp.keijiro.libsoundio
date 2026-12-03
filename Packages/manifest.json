@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "com.unity.burst": "1.8.31",
     "com.unity.ugui": "2.0.0"
   }
 }

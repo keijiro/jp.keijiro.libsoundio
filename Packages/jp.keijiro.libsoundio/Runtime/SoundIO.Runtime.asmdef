@@ -13,12 +13,6 @@
     "precompiledReferences": [],
     "autoReferenced": true,
     "defineConstraints": [],
-    "versionDefines": [
-        {
-            "name": "Unity",
-            "expression": "2021.2.0b6",
-            "define": "USE_UNITY_UNSAFE_UTILITY"
-        }
-    ],
+    "versionDefines": [],
     "noEngineReferences": false
 }
